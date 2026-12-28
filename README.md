@@ -7,11 +7,13 @@
 **Live telemetry and direct truck controls for Euro Truck Simulator 2 & American Truck Simulator on the Ajazz AKP03E**
 
 [![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-ets2-dash/archive/refs/heads/main.zip)
+[![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=ets2-dash)
 [![Guide PDF](https://img.shields.io/badge/📘_Guide-PDF-1f2328?style=for-the-badge)](ETS2Dash-Guide.pdf)
 
 ![Version](https://img.shields.io/badge/version-2.0-3ddc84)
 ![Games](https://img.shields.io/badge/games-ETS2_%7C_ATS-3ddc84)
 ![Platform](https://img.shields.io/badge/platform-Windows_10%2F11_x64-0078d4)
+![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-coming_soon-f3fe39)
 ![License](https://img.shields.io/github/license/cherry-terry/ajazz-ets2-dash)
 
 <img src="images/page1.png" alt="Page 1 · Driving" width="820">
@@ -237,6 +239,10 @@ x86_64-w64-mingw32-g++ -O2 -shared -Isource/scs_sdk source/ets2dash.cpp -o ets2d
 ```
 
 Visual Studio: x64 DLL project, include path `source/scs_sdk`, link `ws2_32.lib`.
+
+## 🌐 More plugins
+
+Try this plugin in the browser and see the others at [deck.k10pixel.com](https://deck.k10pixel.com/). A version for Elgato Stream Deck is coming soon.
 
 ## 📄 License
 
