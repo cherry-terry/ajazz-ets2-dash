@@ -78,6 +78,10 @@ Five ready-made pages. Every layout is only a suggestion: any action can go on a
 
 Needs Windows and the Stream Deck app 7.1 or newer. Not tested on a real Elgato device yet: if something does not work, please open an issue.
 
+**Stream Deck +** shows every dial on the touch strip. Turn a dial to control the truck. Cruise and Retarder show live values from the game.
+
+<img src="images/elgato-touch-strip.png" alt="Touch strip of Stream Deck +: cruise, retarder, wipers, suspension, shades and windows" width="820">
+
 ### ✅ Check that it works
 
 | You see | Meaning |
