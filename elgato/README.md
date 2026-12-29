@@ -4,7 +4,7 @@
 
 ## Install
 
-1. Download [com.diy.ets2dash.streamDeckPlugin](https://github.com/cherry-terry/ajazz-ets2-dash/raw/main/elgato/com.diy.ets2dash.streamDeckPlugin).
+1. Download [com.diy.ets2dash.streamDeckPlugin](https://github.com/cherry-terry/ajazz-ets2-dash/releases/latest/download/com.diy.ets2dash.streamDeckPlugin).
 2. Double-click the file and confirm the installation in the Stream Deck app.
 
 Needs Windows and the Stream Deck app 7.1 or newer.

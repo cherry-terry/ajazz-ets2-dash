@@ -8,8 +8,9 @@
 
 Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Stream Deck](elgato), in beta.
 
-[![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-ets2-dash/archive/refs/heads/main.zip)
+[![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-ets2-dash/releases/latest)
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=ets2-dash)
+[![Downloads](https://img.shields.io/github/downloads/cherry-terry/ajazz-ets2-dash/total?style=for-the-badge&label=downloads&color=2ecc71)](https://github.com/cherry-terry/ajazz-ets2-dash/releases)
 [![Guide PDF](https://img.shields.io/badge/📘_Guide-PDF-1f2328?style=for-the-badge)](ETS2Dash-Guide.pdf)
 
 ![Version](https://img.shields.io/badge/version-2.0-3ddc84)
@@ -71,7 +72,7 @@ Five ready-made pages. Every layout is only a suggestion: any action can go on a
 ### Elgato Stream Deck (beta)
 
 1. **Close the game** and copy `1_game_plugin/ets2dash.dll` into the game folder, as in step 1 above.
-2. Download [com.diy.ets2dash.streamDeckPlugin](https://github.com/cherry-terry/ajazz-ets2-dash/raw/main/elgato/com.diy.ets2dash.streamDeckPlugin).
+2. Download [com.diy.ets2dash.streamDeckPlugin](https://github.com/cherry-terry/ajazz-ets2-dash/releases/latest/download/com.diy.ets2dash.streamDeckPlugin).
 3. Double-click the file and confirm the installation in the Stream Deck app.
 4. Drag actions from the **ETS2 Dash** category onto your keys, or onto the dials of a Stream Deck +.
 5. **Start the game** and click **OK** in the *Advanced SDK features* dialog.
