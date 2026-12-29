@@ -51,6 +51,8 @@ Five ready-made pages. Every layout is only a suggestion: any action can go on a
 
 ## 📦 Installation
 
+### Ajazz and other Stream Dock devices
+
 > [!IMPORTANT]
 > Close the game and Stream Dock completely (including the tray icon) before copying files.
 
@@ -65,6 +67,16 @@ Five ready-made pages. Every layout is only a suggestion: any action can go on a
 4. **Create 5 pages** with the `+` button under the device picture and drag the actions as shown below.
 5. **Physical buttons.** Assign Stream Dock's built-in page switching to the three round buttons on every page: left → page 1, middle → previous, right → next.
 6. **Start the game** and click **OK** in the *Advanced SDK features* dialog. Get into the truck and the keys come alive within a second.
+
+### Elgato Stream Deck (beta)
+
+1. **Close the game** and copy `1_game_plugin/ets2dash.dll` into the game folder, as in step 1 above.
+2. Download [com.diy.ets2dash.streamDeckPlugin](https://github.com/cherry-terry/ajazz-ets2-dash/raw/main/elgato/com.diy.ets2dash.streamDeckPlugin).
+3. Double-click the file and confirm the installation in the Stream Deck app.
+4. Drag actions from the **ETS2 Dash** category onto your keys, or onto the dials of a Stream Deck +.
+5. **Start the game** and click **OK** in the *Advanced SDK features* dialog.
+
+Needs Windows and the Stream Deck app 7.1 or newer. Not tested on a real Elgato device yet: if something does not work, please open an issue.
 
 ### ✅ Check that it works
 
