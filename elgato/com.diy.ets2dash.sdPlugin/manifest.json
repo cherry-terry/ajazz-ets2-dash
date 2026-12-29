@@ -1,0 +1,877 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.diy.ets2dash",
+  "Name": "ETS2 Dash",
+  "Version": "2.0.0.0",
+  "Author": "cherry-terry",
+  "Description": "Telemetry and control for Euro Truck Simulator 2 / American Truck Simulator. Beta for Elgato Stream Deck.",
+  "URL": "https://deck.k10pixel.com/?app=ets2-dash",
+  "Icon": "static/plugin",
+  "Category": "ETS2 Dash",
+  "CategoryIcon": "static/category",
+  "CodePath": "plugin/index.js",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "Nodejs": {
+    "Version": "24"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "Speed Limit",
+      "UUID": "com.diy.ets2dash.speedlimit",
+      "Icon": "static/list-speedlimit",
+      "Tooltip": "Current speed limit",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-speedlimit",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Fuel",
+      "UUID": "com.diy.ets2dash.fuel",
+      "Icon": "static/list-fuel",
+      "Tooltip": "Fuel in the tank and range",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-fuel",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Cruise Control",
+      "UUID": "com.diy.ets2dash.cruise",
+      "Icon": "static/list-cruise",
+      "Tooltip": "Cruise speed. Press: on/off",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-cruise",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Gear",
+      "UUID": "com.diy.ets2dash.gear",
+      "Icon": "static/list-gear",
+      "Tooltip": "Current gear",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-gear",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Distance to Destination",
+      "UUID": "com.diy.ets2dash.distance",
+      "Icon": "static/list-distance",
+      "Tooltip": "Kilometres to the end of the route",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-distance",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Air Pressure",
+      "UUID": "com.diy.ets2dash.airpressure",
+      "Icon": "static/list-airpressure",
+      "Tooltip": "Brake system air pressure",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-airpressure",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Parking Brake",
+      "UUID": "com.diy.ets2dash.parkingbrake",
+      "Icon": "static/list-parkingbrake",
+      "Tooltip": "Parking brake state. Press: toggle",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-parkingbrake",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Engine Brake",
+      "UUID": "com.diy.ets2dash.motorbrake",
+      "Icon": "static/list-motorbrake",
+      "Tooltip": "Engine brake state. Press: toggle",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-motorbrake",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Retarder",
+      "UUID": "com.diy.ets2dash.retarder",
+      "Icon": "static/list-retarder",
+      "Tooltip": "Retarder level. Press: +1, turns off after the maximum",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-retarder",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Differential Lock",
+      "UUID": "com.diy.ets2dash.difflock",
+      "Icon": "static/list-difflock",
+      "Tooltip": "Diff lock state. Press: toggle",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-difflock",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Beacon",
+      "UUID": "com.diy.ets2dash.beacon",
+      "Icon": "static/list-beacon",
+      "Tooltip": "Beacon lights. Press: toggle",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-beacon",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Lights",
+      "UUID": "com.diy.ets2dash.lights",
+      "Icon": "static/list-lights",
+      "Tooltip": "Light mode. Press: next mode, hold: high beam",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-lights",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Delivery Time",
+      "UUID": "com.diy.ets2dash.delivery",
+      "Icon": "static/list-delivery",
+      "Tooltip": "Time left until the delivery deadline",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-delivery",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Game Time",
+      "UUID": "com.diy.ets2dash.gametime",
+      "Icon": "static/list-gametime",
+      "Tooltip": "In-game time and weekday",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-gametime",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Trailer Damage",
+      "UUID": "com.diy.ets2dash.trailerdamage",
+      "Icon": "static/list-trailerdamage",
+      "Tooltip": "Trailer wear and cargo damage",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-trailerdamage",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Fuel Consumption",
+      "UUID": "com.diy.ets2dash.consumption",
+      "Icon": "static/list-consumption",
+      "Tooltip": "Average fuel consumption, L/100 km",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-consumption",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Water Temperature",
+      "UUID": "com.diy.ets2dash.watertemp",
+      "Icon": "static/list-watertemp",
+      "Tooltip": "Coolant temperature",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-watertemp",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Oil Pressure",
+      "UUID": "com.diy.ets2dash.oilpressure",
+      "Icon": "static/list-oilpressure",
+      "Tooltip": "Engine oil pressure",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-oilpressure",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Trailer Coupling",
+      "UUID": "com.diy.ets2dash.attach",
+      "Icon": "static/list-attach",
+      "Tooltip": "Coupling state. Press: attach/detach",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-attach",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Truck Lift Axle",
+      "UUID": "com.diy.ets2dash.liftaxle",
+      "Icon": "static/list-liftaxle",
+      "Tooltip": "Truck lift axle. Press: raise/lower",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-liftaxle",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Trailer Lift Axle",
+      "UUID": "com.diy.ets2dash.trailerliftaxle",
+      "Icon": "static/list-trailerliftaxle",
+      "Tooltip": "Trailer lift axle. Press: raise/lower",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-trailerliftaxle",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Trailer Axle Slide",
+      "UUID": "com.diy.ets2dash.slideaxle",
+      "Icon": "static/list-slideaxle",
+      "Tooltip": "Manual trailer axle adjustment",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-slideaxle",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Trailer Brake",
+      "UUID": "com.diy.ets2dash.trailerbrake",
+      "Icon": "static/list-trailerbrake",
+      "Tooltip": "Brakes the trailer while held",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-trailerbrake",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Reset Suspension",
+      "UUID": "com.diy.ets2dash.suspreset",
+      "Icon": "static/list-suspreset",
+      "Tooltip": "Return suspension to the default height",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-suspreset",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Doors",
+      "UUID": "com.diy.ets2dash.doors",
+      "Icon": "static/list-doors",
+      "Tooltip": "Open/close doors (bus)",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-doors",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Parking Camera",
+      "UUID": "com.diy.ets2dash.parkingcam",
+      "Icon": "static/list-parkingcam",
+      "Tooltip": "Parking camera mode",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-parkingcam",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Cabin Light",
+      "UUID": "com.diy.ets2dash.cabinlight",
+      "Icon": "static/list-cabinlight",
+      "Tooltip": "Toggle the cabin light",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-cabinlight",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Hazard Lights",
+      "UUID": "com.diy.ets2dash.hazard",
+      "Icon": "static/list-hazard",
+      "Tooltip": "Hazard warning lights",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-hazard",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Horn",
+      "UUID": "com.diy.ets2dash.horn",
+      "Icon": "static/list-horn",
+      "Tooltip": "Sounds while held",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-horn",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Cruise +/-",
+      "UUID": "com.diy.ets2dash.k-cruise",
+      "Icon": "static/list-k_cruise",
+      "Tooltip": "Rotate: cruise speed. Push: on/off",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-k_cruise",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Speed up / down",
+          "Push": "Cruise on / off",
+          "Touch": "Cruise on / off"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-k_cruise",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Retarder +/-",
+      "UUID": "com.diy.ets2dash.k-retarder",
+      "Icon": "static/list-k_retarder",
+      "Tooltip": "Rotate: retarder level. Push: engine brake",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-k_retarder",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Retarder",
+          "Push": "Engine brake",
+          "Touch": "Engine brake"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-k_retarder",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Wipers",
+      "UUID": "com.diy.ets2dash.k-wipers",
+      "Icon": "static/list-k_wipers",
+      "Tooltip": "Rotate: wiper mode",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-k_wipers",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Wipers"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-k_wipers",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Front Suspension",
+      "UUID": "com.diy.ets2dash.k-frontsusp",
+      "Icon": "static/list-k_frontsusp",
+      "Tooltip": "Rotate: up/down. Push: reset suspension",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-k_frontsusp",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Raise / lower",
+          "Push": "Reset",
+          "Touch": "Reset"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-k_frontsusp",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Rear Suspension",
+      "UUID": "com.diy.ets2dash.k-rearsusp",
+      "Icon": "static/list-k_rearsusp",
+      "Tooltip": "Rotate: up/down. Push: reset suspension",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-k_rearsusp",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Raise / lower",
+          "Push": "Reset",
+          "Touch": "Reset"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-k_rearsusp",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Trailer Suspension",
+      "UUID": "com.diy.ets2dash.k-trailersusp",
+      "Icon": "static/list-k_trailersusp",
+      "Tooltip": "Rotate: up/down. Push: reset suspension",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-k_trailersusp",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Raise / lower",
+          "Push": "Reset",
+          "Touch": "Reset"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-k_trailersusp",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Trailer Axle Slide",
+      "UUID": "com.diy.ets2dash.k-slideaxle",
+      "Icon": "static/list-k_slideaxle",
+      "Tooltip": "Rotate: forward/back. Push: manual mode",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-k_slideaxle",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Slide axle",
+          "Push": "Manual mode",
+          "Touch": "Manual mode"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-k_slideaxle",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Left Sun Shade",
+      "UUID": "com.diy.ets2dash.k-lshade",
+      "Icon": "static/list-k_lshade",
+      "Tooltip": "Rotate: up/down",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-k_lshade",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Shade up / down"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-k_lshade",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Right Sun Shade",
+      "UUID": "com.diy.ets2dash.k-rshade",
+      "Icon": "static/list-k_rshade",
+      "Tooltip": "Rotate: up/down",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-k_rshade",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Shade up / down"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-k_rshade",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Driver Window",
+      "UUID": "com.diy.ets2dash.k-lwindow",
+      "Icon": "static/list-k_lwindow",
+      "Tooltip": "Rotate: close/open",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-k_lwindow",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Close / open"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-k_lwindow",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Passenger Window",
+      "UUID": "com.diy.ets2dash.k-rwindow",
+      "Icon": "static/list-k_rwindow",
+      "Tooltip": "Rotate: close/open",
+      "Controllers": [
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-k_rwindow",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Close / open"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-k_rwindow",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    }
+  ]
+}

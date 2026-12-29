@@ -13,7 +13,7 @@
 ![Version](https://img.shields.io/badge/version-2.0-3ddc84)
 ![Games](https://img.shields.io/badge/games-ETS2_%7C_ATS-3ddc84)
 ![Platform](https://img.shields.io/badge/platform-Windows_10%2F11_x64-0078d4)
-![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-coming_soon-f3fe39)
+[![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-beta-f3fe39)](elgato)
 ![License](https://img.shields.io/github/license/cherry-terry/ajazz-ets2-dash)
 
 <img src="images/page1.png" alt="Page 1 · Driving" width="820">
@@ -242,7 +242,7 @@ Visual Studio: x64 DLL project, include path `source/scs_sdk`, link `ws2_32.lib`
 
 ## 🌐 More plugins
 
-Try this plugin in the browser and see the others at [deck.k10pixel.com](https://deck.k10pixel.com/). A version for Elgato Stream Deck is coming soon.
+Try this plugin in the browser and see the others at [deck.k10pixel.com](https://deck.k10pixel.com/). A beta version for Elgato Stream Deck is in the [elgato](elgato) folder, not tested on a real device yet.
 
 ## 📄 License
 
