@@ -6,12 +6,13 @@
 
 **Live telemetry and direct truck controls for Euro Truck Simulator 2 & American Truck Simulator on the Ajazz AKP03E**
 
-Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Stream Deck](elgato), in beta.
+Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6](#which-devices-work), which use the same app. There is also a [version for Elgato Stream Deck](elgato), in beta.
 
 [![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-ets2-dash/releases/latest)
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=ets2-dash)
 [![Downloads](https://img.shields.io/github/downloads/cherry-terry/ajazz-ets2-dash/total?style=for-the-badge&label=downloads&color=2ecc71)](https://github.com/cherry-terry/ajazz-ets2-dash/releases)
 [![Report a problem](https://img.shields.io/badge/Report_a_problem-GitHub-ff6b5e?style=for-the-badge)](https://github.com/cherry-terry/ajazz-ets2-dash/issues/new)
+[<img src="images/fifine.png" height="28" alt="Fifine AmpliGame D6">](#which-devices-work)
 [![Guide PDF](https://img.shields.io/badge/📘_Guide-PDF-1f2328?style=for-the-badge)](ETS2Dash-Guide.pdf)
 
 ![Version](https://img.shields.io/badge/version-2.0-3ddc84)
@@ -51,9 +52,32 @@ Five ready-made pages. Every layout is only a suggestion: any action can go on a
   </tr>
 </table>
 
+## Which devices work
+
+| Device | Knobs | Status |
+|---|---|---|
+| Ajazz AKP03E | 3 | Made for this device |
+| Other Ajazz, MiraBox and VSDinside devices with the Stream Dock app | depends on the model | Should work, not tested |
+| Fifine AmpliGame D6 with the fifine Control Deck app | none | Should work, not tested |
+| Elgato Stream Deck | only Stream Deck + | [Beta](elgato), not tested on a device |
+
+### No knobs on your device?
+
+All 29 key actions work. **The 11 knob actions need a knob**:
+
+| What you want | With a knob | With keys only |
+|---|---|---|
+| Cruise control | Turn: speed. Press: on/off | Tap **Cruise Control**: on/off. The speed can't be changed |
+| Retarder | Turn: level up and down | Tap **Retarder**: one level up, off after the highest |
+| Suspension height (front, rear, trailer) | Turn. Press: reset | Tap **Reset Suspension** only |
+| Slide the trailer axle | Turn. Press: manual adjustment | Tap **Trailer Axle Slide**: manual adjustment only |
+| Wipers, sun shades, windows | Turn | Not available |
+
+What is not available on the keys stays on your usual game controls.
+
 ## 📦 Installation
 
-### Ajazz and other Stream Dock devices
+### Ajazz, MiraBox, VSDinside and Fifine
 
 > [!IMPORTANT]
 > Close the game and Stream Dock completely (including the tray icon) before copying files.
@@ -69,6 +93,8 @@ Five ready-made pages. Every layout is only a suggestion: any action can go on a
 4. **Create 5 pages** with the `+` button under the device picture and drag the actions as shown below.
 5. **Physical buttons.** Assign Stream Dock's built-in page switching to the three round buttons on every page: left → page 1, middle → previous, right → next.
 6. **Start the game** and click **OK** in the *Advanced SDK features* dialog. Get into the truck and the keys come alive within a second.
+
+On a Fifine D6 the app is called **fifine Control Deck** (3.10.188 or newer). The folder and the steps are the same. The D6 has no knobs and no round buttons, so put page switching on its keys.
 
 ### Elgato Stream Deck (beta)
 
