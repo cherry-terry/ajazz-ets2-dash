@@ -12,7 +12,6 @@ Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6]
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=ets2-dash)
 [![Downloads](https://img.shields.io/github/downloads/cherry-terry/ajazz-ets2-dash/total?style=for-the-badge&label=downloads&color=2ecc71)](https://github.com/cherry-terry/ajazz-ets2-dash/releases)
 [![Report a problem](https://img.shields.io/badge/Report_a_problem-GitHub-ff6b5e?style=for-the-badge)](https://github.com/cherry-terry/ajazz-ets2-dash/issues/new)
-[<img src="images/fifine.png" height="28" alt="Fifine AmpliGame D6">](#which-devices-work)
 [![Guide PDF](https://img.shields.io/badge/📘_Guide-PDF-1f2328?style=for-the-badge)](ETS2Dash-Guide.pdf)
 
 ![Version](https://img.shields.io/badge/version-2.0-3ddc84)
