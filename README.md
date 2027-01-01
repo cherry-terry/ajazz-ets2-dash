@@ -6,7 +6,7 @@
 
 **Live telemetry and direct truck controls for Euro Truck Simulator 2 & American Truck Simulator on the Ajazz AKP03E**
 
-Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6](#which-devices-work), which use the same app. There is also a [version for Elgato Stream Deck](elgato), in beta.
+Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6](#which-devices-work), which use the same app. There is also a [version for Elgato Stream Deck](elgato).
 
 [![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-ets2-dash/releases/latest)
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=ets2-dash)
@@ -17,7 +17,7 @@ Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6]
 ![Version](https://img.shields.io/badge/version-2.0-3ddc84)
 ![Games](https://img.shields.io/badge/games-ETS2_%7C_ATS-3ddc84)
 ![Platform](https://img.shields.io/badge/platform-Windows_10%2F11_x64-0078d4)
-[![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-beta-f3fe39)](elgato)
+[![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-supported-3ddc84)](elgato)
 ![License](https://img.shields.io/github/license/cherry-terry/ajazz-ets2-dash)
 
 <img src="images/page1.png" alt="Page 1 · Driving" width="820">
@@ -58,7 +58,7 @@ Five ready-made pages. Every layout is only a suggestion: any action can go on a
 | Ajazz AKP03E | 3 | Made for this device |
 | Other Ajazz, MiraBox and VSDinside devices with the Stream Dock app | depends on the model | Should work, not tested |
 | Fifine AmpliGame D6 with the fifine Control Deck app | none | Should work, not tested |
-| Elgato Stream Deck | only Stream Deck + | [Beta](elgato), not tested on a device |
+| Elgato Stream Deck | only Stream Deck + | [Works](elgato), tested with Stream Deck Mobile |
 
 ### No knobs on your device?
 
@@ -95,7 +95,7 @@ What is not available on the keys stays on your usual game controls.
 
 On a Fifine D6 the app is called **fifine Control Deck** (3.10.188 or newer). The folder and the steps are the same. The D6 has no knobs and no round buttons, so put page switching on its keys.
 
-### Elgato Stream Deck (beta)
+### Elgato Stream Deck
 
 1. **Close the game** and copy `1_game_plugin/ets2dash.dll` into the game folder, as in step 1 above.
 2. Download [com.diy.ets2dash.streamDeckPlugin](https://github.com/cherry-terry/ajazz-ets2-dash/releases/latest/download/com.diy.ets2dash.streamDeckPlugin).
@@ -103,7 +103,7 @@ On a Fifine D6 the app is called **fifine Control Deck** (3.10.188 or newer). Th
 4. Drag actions from the **ETS2 Dash** category onto your keys, or onto the dials of a Stream Deck +.
 5. **Start the game** and click **OK** in the *Advanced SDK features* dialog.
 
-Needs Windows and the Stream Deck app 7.1 or newer. Not tested on a real Elgato device yet: if something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-ets2-dash/issues/new).
+Needs Windows and the Stream Deck app 7.1 or newer. If something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-ets2-dash/issues/new).
 
 **Stream Deck +** shows every dial on the touch strip. Turn a dial to control the truck. Cruise and Retarder show live values from the game.
 
